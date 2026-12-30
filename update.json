@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "测试版2.02",
+  "versionCode": 66,
+  "versionName": "测试版2.03",
   "size": 537654,
-  "sha256": "d3a0d086f53922660029ff78747e7d9465b38d01bc48d93a8e624db027cbe298",
-  "url": "LAN-Shanchuan-2.02.apk",
-  "notes": "普通安装先体检（提权实测 uid、安装器在不在、未知来源、pm 是否空转）；系统安装器没真装上就自动转备用静默安装（新增会话式通道）",
-  "updated": "2026-12-30 22:14:14"
+  "sha256": "38fccd82a45b4b307844736239e50f987fcda86b5d9b24e88fcd14ffc02fc0dc",
+  "url": "LAN-Shanchuan-2.03.apk",
+  "notes": "安装通道文案统一：不再出现「落盘」，改叫「直投Data」；安装日志、弹窗标题与说明同步",
+  "updated": "2026-12-30 22:37:05"
 }
