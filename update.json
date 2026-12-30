@@ -1,9 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "测试版2.00",
+  "versionCode": 64,
+  "versionName": "测试版2.01",
   "size": 529462,
-  "sha256": "aa0e38572a810f3099368752a6493e58121fba3877e57852316be5116ae49ab3",
-  "url": "LAN-Shanchuan-2.00.apk",
-  "notes": "测试版2.00（versionCode 63）：版本号改用「测试版N.NN」；系统设置入口只留全部设置/开发者选项；日志只留发送查询码；检查更新必有回应",
-  "updated": "2026-12-30 13:04:42"
+  "sha256": "86976ff0b0013bdfacbc36a9c7a4d1776e3470f950e077ede44c804e64c2043c",
+  "url": "LAN-Shanchuan-2.01.apk",
+  "notes": "测试版2.01：首页「安卓设置」小标题同步为「全部设置、开发者选项 · 2 个入口」；检查更新不再被首页自动检查挡住（点了就有进度框）",
+  "updated": "2026-12-30 21:46:58"
 }
