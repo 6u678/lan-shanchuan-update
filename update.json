@@ -1,9 +1,9 @@
 {
-  "versionCode": 60,
-  "versionName": "1.3.14.bate60",
-  "size": 533887,
-  "sha256": "7f09b3250401aec9e7002de55788f18d5f12d2b4ecfd7bc248b5e234fcf485c5",
-  "url": "LAN-Shanchuan-1.3.14.bate60.apk",
-  "notes": "首版在线更新通道；bate60 修复点击崩溃与包名 com.a6u678.files",
-  "updated": "2026-12-30 12:32:30"
+  "versionCode": 61,
+  "versionName": "1.3.14.bate61",
+  "size": 529462,
+  "sha256": "b8dd6b0d445804c8ab69e9c58e9b6287d84a02f83e3c08acf4142e7494c26ff6",
+  "url": "LAN-Shanchuan-1.3.14.bate61.apk",
+  "notes": "bate61：系统设置入口只留「全部设置 / 开发者选项」且整页自写；日志页删掉「导出」只留发送查询码；检查更新点了必有回应（进度框 + 结果框，逐镜像写日志）",
+  "updated": "2026-12-30 12:49:43"
 }
