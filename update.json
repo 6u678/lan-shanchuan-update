@@ -1,9 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "1.3.14.bate62",
+  "versionCode": 63,
+  "versionName": "测试版2.00",
   "size": 529462,
-  "sha256": "abca7bffc7d4d3fa4c3a2f4bf5ab64a3d511012446150ced94ba9c54e857db05",
-  "url": "LAN-Shanchuan-1.3.14.bate62.apk",
-  "notes": "bate62：系统设置入口只留「全部设置 / 开发者选项」且整页自写；日志页删「导出」只留发送查询码；检查更新点了必有回应（进度框+结果框+逐镜像日志），多镜像取版本号最大的清单（避开 jsDelivr 缓存旧清单）",
-  "updated": "2026-12-30 12:53:49"
+  "sha256": "aa0e38572a810f3099368752a6493e58121fba3877e57852316be5116ae49ab3",
+  "url": "LAN-Shanchuan-2.00.apk",
+  "notes": "测试版2.00（versionCode 63）：版本号改用「测试版N.NN」；系统设置入口只留全部设置/开发者选项；日志只留发送查询码；检查更新必有回应",
+  "updated": "2026-12-30 13:04:42"
 }
