@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
-  "versionName": "测试版2.15",
+  "versionCode": 79,
+  "versionName": "测试版2.16",
   "size": 545846,
-  "sha256": "710c6abfd28adc8eb36b176bf11bf2bf5631bdd2ee632ee74e921809fb5f9345",
-  "url": "LAN-Shanchuan-2.15.apk",
+  "sha256": "2a28e39787107dcceef0a3e82efb86f5fade78ed288f2dda1fe68db37e1c619b",
+  "url": "LAN-Shanchuan-2.16.apk",
   "notes": "修复了已知Bug，新增了未知Bug.",
-  "updated": "2026-12-31 18:02:18"
+  "updated": "2026-12-31 18:08:20"
 }
